@@ -14,7 +14,6 @@ HOW TO USE THIS FILE
 Solutions are included at the bottom. Try not to look until you have made a
 genuine attempt.
 
-Python 3.10+ recommended. No third-party packages are required.
 """
 
 import argparse
